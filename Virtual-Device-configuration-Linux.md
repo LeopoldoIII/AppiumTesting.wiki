@@ -1,4 +1,4 @@
-Some times you have to perform a couple of adjustments, to get a virtual device working properly
+Some times you have to perform a couple of adjustments to get a virtual device working properly
 
 Run the following command 
 
